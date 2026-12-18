@@ -1,5 +1,16 @@
 # HIFI WALKER H2 — Savustamo Mod
 
+| Päävalikko | Levyarkisto |
+| :---: | :---: |
+| ![RC3-päävalikko](screenshots/rc3-main-menu.webp) | ![RC3-levyarkisto](screenshots/rc3-music-library.webp) |
+| **Soittosäädöt** | **Soittosäädöt (jatkuu)** |
+| ![RC3-soittosäädöt](screenshots/rc3-playback-settings.webp) | ![RC3-soittosäädöt, jatkuu](screenshots/rc3-playback-settings-continued.webp) |
+| **Konehuone** | **Konehuone (jatkuu)** |
+| ![RC3-konehuone](screenshots/rc3-system-settings.webp) | ![RC3-konehuone, jatkuu](screenshots/rc3-system-settings-continued.webp) |
+
+*Aitoja valokuvia RC3:sta fyysisellä H2-soittimella. Näyttö on rajattu, suoristettu ja värikorjattu; käyttöliittymää ei ole piirretty uudelleen.*
+
+
 Savustamo Labin H2-modi on fyysisen musiikkisoittimen käyttöliittymän uudistus. Tavoitteena on selkeä, luettava ja teeman mukaan yhtenäinen käyttöliittymä, suomenkieliset valikot sekä alkuperäisen soittimen toiminnan säilyttäminen.
 
 ## RC3 – laitteella toimivaksi todettu
