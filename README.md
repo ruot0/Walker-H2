@@ -42,6 +42,17 @@ Suunniteltu spektrinäyttö käyttää teeman korosteväriä ja toistonäkymän 
 
 RC4 ei ole asennusvalmis. QEMU-ajot, paketin readback-tarkistukset ja fyysinen laitekoe ovat vielä tekemättä.
 
+## RC5 – FM-radio, Wi-Fi ja internetradio
+
+RC5:n tavoitteena ovat FM-radio, Wi-Fi-tuki, Wi-Fi-radio (internetradio) sekä sisäisen kellon toiminta. RC4 hyväksytään ensin fyysisellä laitteella; FM-tutkimus etenee erillisenä sivuprojektina.
+
+- Alkuperäisen HiBy Playerin FM-toiminnot ja ALSA-ohjausrajapinta on tunnistettu MIPS-konekoodista.
+- RC3:n BusyBox ja ALSA-työkalut käynnistyvät QEMU-testikopiossa. FM05-laitteistodiagnostiikka on vielä kesken.
+- Fyysisen FM-vastaanottimen, Wi-Fi-yhteyden ja radioiden äänireitin toimivuutta ei ole varmennettu.
+- RC5:n julkaisuun hyväksytään vain toimiviksi testatut ominaisuudet. RC4:ään ei lisätä FM-kokeiluja.
+
+[Tarkempi RC5-radiokehityksen tilanne, tutkimustulokset ja hyväksyntäketju](docs/RC5_RADIO_DEVELOPMENT.md).
+
 ## Tekniset tarkistukset
 
 RC3:n kehityksessä on käytetty MIPS32r2 little-endian -käskyjen rajattua emulointia, QEMU MIPS -osajärjestelmäkokeita sekä UBIFS- ja ISO-kuvien offline-varmennusta.
